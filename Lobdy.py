@@ -54,4 +54,4 @@ RIDDLES = [
     "I get one eye but I no fit see. Wetin be me? \nAnswer: Needle",
     "Wetin go up but never come down? \nAnswer: Age",
     "I dey run but I no get leg. Wetin be me? \nAnswer: Water",
-    "Wetin be full when you dey eat from am? \nAnswer
+    "Wetin be full when you dey eat from am? \nAnswer: Plate",
