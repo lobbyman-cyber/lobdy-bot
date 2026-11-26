@@ -190,7 +190,7 @@ def get_next(pool, user_id, name):
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text("Welcome to Lobdy! \n\n/motivation - Daily Ginger\n/riddle - Riddle\n/joke - Naija Joke\n/meme - Meme\n/news - Daily News\n\nTap again for next one. When you finish today 30, come back tomorrow!")
 
-async def make_handler(pool, name, done_msg):
+def make_handler(pool, name, done_msg):
     async def handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
         item = get_next(pool, update.effective_user.id, name)
         if item is None:
